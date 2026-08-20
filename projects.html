@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets & Portfolio | Hawa Pouye - Directrice Artistique</title>
+  <meta name="description" content="Explorez l'ensemble des créations de Hawa Pouye : identités de marques, affiches événementielles, packagings, couvertures, calendriers et campagnes publicitaires.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">
+        <span class="dot"></span>
+        <span>HAWA POUYE</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="about.html" class="nav-link">À Propos</a>
+        <a href="projects.html" class="nav-link active">Projets</a>
+        <a href="branding.html" class="nav-link">Branding</a>
+        <a href="affiches.html" class="nav-link">Affiches</a>
+        <a href="covers.html" class="nav-link">Covers</a>
+        <a href="campagnes.html" class="nav-link">Campagnes</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="btn-header">
+        <span>Me contacter</span>
+        <span class="arrow-icon"><i class="fas fa-arrow-right"></i></span>
+      </a>
+
+      <button class="mobile-toggle" aria-label="Menu Mobile">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PAGE BANNER ================= -->
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-tag">Galerie Complète</span>
+        <h1 class="section-title">Tous les Projets Graphiques</h1>
+        <p class="section-subtitle">Découvrez mes réalisations en identité de marque, logotypes, affiches, édition, couvertures, calendriers et campagnes publicitaires.</p>
+      </div>
+    </section>
+
+    <!-- ================= FILTRES & GRILLE DE PROJETS ================= -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <!-- Barre de filtres -->
+        <div class="filter-wrapper">
+          <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">Tous les Projets</button>
+            <button class="filter-btn" data-filter="branding">Branding & Logofolio</button>
+            <button class="filter-btn" data-filter="affiches">Affiches & Posters</button>
+            <button class="filter-btn" data-filter="campagnes">Campagnes & Social</button>
+            <button class="filter-btn" data-filter="covers">Covers & Édition</button>
+            <button class="filter-btn" data-filter="calendrier">Calendrier 2026</button>
+          </div>
+        </div>
+
+        <!-- Grille de Projets -->
+        <div class="projects-grid" id="portfolioGrid">
+          
+          <!-- 1. Manger Bio (Affiches) -->
+          <div class="project-card" data-category="affiches" data-lightbox data-title="Manger Bio - Campagne Santé & Nutrition" data-category-label="Santé & Alimentation" data-src="recent/MANGER-BIO.jpg">
+            <div class="project-thumb">
+              <img src="recent/MANGER-BIO.jpg" alt="Manger Bio">
+              <span class="project-badge-count" style="background: var(--primary);"><i class="fas fa-sparkles"></i> Nouveau</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Santé & Nutrition</span><span class="project-year">2025</span></div>
+              <h3 class="project-name">Manger Bio</h3>
+              <p class="project-excerpt">Affiche percutante et chaleureuse pour promouvoir l'alimentation saine et les produits bio.</p>
+              <div class="project-tags"><span class="tag-pill">Bio</span><span class="tag-pill">Santé</span></div>
+            </div>
+          </div>
+
+          <!-- 2. Octobre Rose (Affiches) -->
+          <div class="project-card" data-category="affiches" data-lightbox data-title="Octobre Rose - Sensibilisation & Solidarité" data-category-label="Santé & Société" data-src="recent/octobre-rose.jpg">
+            <div class="project-thumb">
+              <img src="recent/octobre-rose.jpg" alt="Octobre Rose">
+              <span class="project-badge-count" style="background: var(--primary);"><i class="fas fa-sparkles"></i> Nouveau</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Sensibilisation</span><span class="project-year">2025</span></div>
+              <h3 class="project-name">Octobre Rose</h3>
+              <p class="project-excerpt">Visuel engagé et élégant pour la campagne de sensibilisation et dépistage.</p>
+              <div class="project-tags"><span class="tag-pill">Solidarité</span><span class="tag-pill">Santé</span></div>
+            </div>
+          </div>
+
+          <!-- 3. BS Calendrier 2026 (Calendrier) -->
+          <div class="project-card" data-category="calendrier" data-lightbox data-title="BS Consulting - Calendrier 2026" data-category-label="Calendrier" data-src="affiches/bs-consulting/cover.jpg">
+            <div class="project-thumb">
+              <img src="affiches/bs-consulting/cover.jpg" alt="Calendrier 2026">
+              <span class="project-badge-count"><i class="fas fa-file-pdf"></i> PDF & Print</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Édition & Calendrier</span><span class="project-year">2026</span></div>
+              <h3 class="project-name">BS Calendrier Officiel 2026</h3>
+              <p class="project-excerpt">Direction artistique et mise en page du calendrier annuel BS Consulting 2026.</p>
+              <a href="calendrier/bs calendrier 2026.pdf" target="_blank" class="btn-primary" style="padding: 10px 20px; font-size: 0.85rem; justify-content: center; width: 100%; margin-top: 10px;">
+                <i class="fas fa-file-pdf" style="margin-right: 6px;"></i> Télécharger le PDF (1.7 Mo)
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. Café Ndar (Branding) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Café Ndar - Identité Visuelle Complète" data-category-label="Branding" data-gallery='[
+            {"src":"branding/cafe-ndar/cover.jpg", "title":"Café Ndar - Couverture"},
+            {"src":"branding/cafe-ndar/img1.jpg", "title":"Café Ndar - Papeterie & Cartes"},
+            {"src":"branding/cafe-ndar/img2.jpg", "title":"Café Ndar - Déclinaisons de Marque"},
+            {"src":"branding/cafe-ndar/img3.jpg", "title":"Café Ndar - Packaging Café"},
+            {"src":"branding/cafe-ndar/img4.jpg", "title":"Café Ndar - Goodies & Sac"},
+            {"src":"branding/cafe-ndar/img5.jpg", "title":"Café Ndar - Signalétique & Affiche"},
+            {"src":"branding/cafe-ndar/img6.jpg", "title":"Café Ndar - Identité Globale"}
+          ]'>
+            <div class="project-thumb">
+              <img src="branding/cafe-ndar/cover.jpg" alt="Café Ndar Branding">
+              <span class="project-badge-count"><i class="fas fa-images"></i> 7 visuels</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Branding & Identité</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Café Ndar</h3>
+              <p class="project-excerpt">Identité visuelle complète et univers de marque inspiré de la richesse culturelle de Saint-Louis.</p>
+              <div class="project-tags"><span class="tag-pill">Logo</span><span class="tag-pill">Packaging</span></div>
+            </div>
+          </div>
+
+          <!-- 5. Safaa Lips (Branding) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Safaa Lips - Cosmétique & Soins" data-category-label="Branding" data-gallery='[
+            {"src":"branding/safaa-lips/cover.jpg", "title":"Safaa Lips - Couverture"},
+            {"src":"branding/safaa-lips/img1.jpg", "title":"Safaa Lips - Packaging Gloss"},
+            {"src":"branding/safaa-lips/img2.jpg", "title":"Safaa Lips - Gamme de Couleurs"},
+            {"src":"branding/safaa-lips/img3.jpg", "title":"Safaa Lips - Logo & Typographie"},
+            {"src":"branding/safaa-lips/img4.jpg", "title":"Safaa Lips - Packaging Box"},
+            {"src":"branding/safaa-lips/img5.jpg", "title":"Safaa Lips - Affiche Publicitaire"},
+            {"src":"branding/safaa-lips/img6.jpg", "title":"Safaa Lips - Direction Visuelle"}
+          ]'>
+            <div class="project-thumb">
+              <img src="branding/safaa-lips/cover.jpg" alt="Safaa Lips Branding">
+              <span class="project-badge-count"><i class="fas fa-images"></i> 7 visuels</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Branding Cosmétique</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Safaa Lips</h3>
+              <p class="project-excerpt">Création de marque luxueuse et vibrante pour une gamme de produits cosmétiques haut de gamme.</p>
+              <div class="project-tags"><span class="tag-pill">Cosmetics</span><span class="tag-pill">Luxury</span></div>
+            </div>
+          </div>
+
+          <!-- 6. Ker Déco (Branding) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Ker Déco - Architecture d'Intérieur & Design" data-category-label="Branding" data-gallery='[
+            {"src":"branding/ker-deco/cover.jpg", "title":"Ker Déco - Couverture"},
+            {"src":"branding/ker-deco/img1.jpg", "title":"Ker Déco - Identité Visuelle & Logo"},
+            {"src":"branding/ker-deco/img2.jpg", "title":"Ker Déco - Charte Graphique & Typographie"},
+            {"src":"branding/ker-deco/img3.jpg", "title":"Ker Déco - Papeterie & Cartes"},
+            {"src":"branding/ker-deco/img4.jpg", "title":"Ker Déco - Supports & Brochures"},
+            {"src":"branding/ker-deco/img5.jpg", "title":"Ker Déco - Signalétique Intérieure"},
+            {"src":"branding/ker-deco/img6.jpg", "title":"Ker Déco - Univers de Marque"}
+          ]'>
+            <div class="project-thumb">
+              <img src="branding/ker-deco/cover.jpg" alt="Ker Déco Branding">
+              <span class="project-badge-count"><i class="fas fa-images"></i> 7 visuels</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Branding & Architecture</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Ker Déco</h3>
+              <p class="project-excerpt">Identité visuelle contemporaine et épurée pour un studio d'architecture d'intérieur et mobilier.</p>
+              <div class="project-tags"><span class="tag-pill">Interior</span><span class="tag-pill">Minimal</span></div>
+            </div>
+          </div>
+
+          <!-- 7. Gotecom (Branding) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Gotecom - Télécoms & Connectivité" data-category-label="Branding" data-gallery='[
+            {"src":"branding/gotecom/cover.jpg", "title":"Gotecom - Couverture"},
+            {"src":"branding/gotecom/img1.jpg", "title":"Gotecom - Identité Visuelle & Logo"},
+            {"src":"branding/gotecom/img2.jpg", "title":"Gotecom - Univers Télécoms & Réseaux"},
+            {"src":"branding/gotecom/img3.jpg", "title":"Gotecom - Papeterie Corporate"},
+            {"src":"branding/gotecom/img4.jpg", "title":"Gotecom - Déclinaisons Print & Digital"},
+            {"src":"branding/gotecom/img5.jpg", "title":"Gotecom - Signalétique & Enseigne"},
+            {"src":"branding/gotecom/img6.jpg", "title":"Gotecom - Guide de Marque"}
+          ]'>
+            <div class="project-thumb">
+              <img src="branding/gotecom/cover.jpg" alt="Gotecom Branding">
+              <span class="project-badge-count"><i class="fas fa-images"></i> 7 visuels</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Branding Corporate</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Gotecom</h3>
+              <p class="project-excerpt">Identité de marque solide symbolisant la connectivité, l'innovation technologique et la performance.</p>
+              <div class="project-tags"><span class="tag-pill">Telecom</span><span class="tag-pill">Corporate</span></div>
+            </div>
+          </div>
+
+          <!-- 8. Regel By Astel (Branding) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Regel By Astel - Haute Couture & Mode" data-category-label="Branding" data-gallery='[
+            {"src":"branding/regel-by-astel/cover.jpg", "title":"Regel By Astel - Couverture"},
+            {"src":"branding/regel-by-astel/img1.jpg", "title":"Regel By Astel - Identité Visuelle & Logo"},
+            {"src":"branding/regel-by-astel/img2.jpg", "title":"Regel By Astel - Typographie Couture"},
+            {"src":"branding/regel-by-astel/img3.jpg", "title":"Regel By Astel - Étiquettes & Packaging"},
+            {"src":"branding/regel-by-astel/img4.jpg", "title":"Regel By Astel - Sacs & Packaging Mode"},
+            {"src":"branding/regel-by-astel/img5.jpg", "title":"Regel By Astel - Papeterie & Cartes"},
+            {"src":"branding/regel-by-astel/img6.jpg", "title":"Regel By Astel - Univers de Marque"}
+          ]'>
+            <div class="project-thumb">
+              <img src="branding/regel-by-astel/cover.jpg" alt="Regel By Astel Branding">
+              <span class="project-badge-count"><i class="fas fa-images"></i> 7 visuels</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Mode & Couture</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Regel By Astel</h3>
+              <p class="project-excerpt">Branding raffiné et typographie couture pour une maison de création textile et confection de prestige.</p>
+              <div class="project-tags"><span class="tag-pill">Fashion</span><span class="tag-pill">Luxury</span></div>
+            </div>
+          </div>
+
+          <!-- 9. Dakar Hub Tech (Logofolio) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Dakar Hub Tech - Innovation" data-category-label="Logofolio" data-src="Logofolio/Dakar-hub-tech.jpg">
+            <div class="project-thumb" style="background: #0c0e14; display: flex; align-items: center; justify-content: center;">
+              <img src="Logofolio/Dakar-hub-tech.jpg" alt="Dakar Hub Tech" style="object-fit: contain; padding: 20px;">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Logofolio Tech</span><span class="project-year">2025</span></div>
+              <h3 class="project-name">Dakar Hub Tech</h3>
+              <p class="project-excerpt">Identité visuelle moderne pour un hub d'innovation digital.</p>
+              <div class="project-tags"><span class="tag-pill">Tech</span><span class="tag-pill">Logo</span></div>
+            </div>
+          </div>
+
+          <!-- 10. Ker Déco (Logofolio) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Ker Déco - Architecture & Intérieur" data-category-label="Logofolio" data-src="Logofolio/Ker-deco.jpg">
+            <div class="project-thumb" style="background: #0c0e14; display: flex; align-items: center; justify-content: center;">
+              <img src="Logofolio/Ker-deco.jpg" alt="Ker Déco Logo" style="object-fit: contain; padding: 20px;">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Logofolio Déco</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Ker Déco (Logo)</h3>
+              <p class="project-excerpt">Symbole architectural minimaliste incarnant l'art de vivre moderne.</p>
+              <div class="project-tags"><span class="tag-pill">Interior</span><span class="tag-pill">Logo</span></div>
+            </div>
+          </div>
+
+          <!-- 11. Regel By Astel (Logofolio) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Regel By Astel - Mode & Couture" data-category-label="Logofolio" data-src="Logofolio/regel-by-astel.jpg">
+            <div class="project-thumb" style="background: #0c0e14; display: flex; align-items: center; justify-content: center;">
+              <img src="Logofolio/regel-by-astel.jpg" alt="Regel By Astel Logo" style="object-fit: contain; padding: 20px;">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Logofolio Mode</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Regel By Astel (Logo)</h3>
+              <p class="project-excerpt">Typographie couture raffinée pour une maison de mode prestigieuse.</p>
+              <div class="project-tags"><span class="tag-pill">Fashion</span><span class="tag-pill">Logo</span></div>
+            </div>
+          </div>
+
+          <!-- 12. Gotecom (Logofolio) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Gotecom - Télécoms & Réseaux" data-category-label="Logofolio" data-src="Logofolio/Gotecom.jpg">
+            <div class="project-thumb" style="background: #0c0e14; display: flex; align-items: center; justify-content: center;">
+              <img src="Logofolio/Gotecom.jpg" alt="Gotecom Logo" style="object-fit: contain; padding: 20px;">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Logofolio Télécoms</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Gotecom (Logo)</h3>
+              <p class="project-excerpt">Identité corporate solide symbolisant l'innovation réseau.</p>
+              <div class="project-tags"><span class="tag-pill">Telecom</span><span class="tag-pill">Logo</span></div>
+            </div>
+          </div>
+
+          <!-- 13. Kifa Édition (Logofolio) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Kifa Édition - Maison d'Édition" data-category-label="Logofolio" data-src="Logofolio/Kifa-edition.jpg">
+            <div class="project-thumb" style="background: #0c0e14; display: flex; align-items: center; justify-content: center;">
+              <img src="Logofolio/Kifa-edition.jpg" alt="Kifa Édition Logo" style="object-fit: contain; padding: 20px;">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Logofolio Édition</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Kifa Édition</h3>
+              <p class="project-excerpt">Logo emblématique pour une maison d'édition littéraire.</p>
+              <div class="project-tags"><span class="tag-pill">Édition</span><span class="tag-pill">Logo</span></div>
+            </div>
+          </div>
+
+          <!-- 14. Sama Bokk (Logofolio) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Sama Bokk - Communauté & Partage" data-category-label="Logofolio" data-src="Logofolio/Sama-bokk.jpg">
+            <div class="project-thumb" style="background: #0c0e14; display: flex; align-items: center; justify-content: center;">
+              <img src="Logofolio/Sama-bokk.jpg" alt="Sama Bokk Logo" style="object-fit: contain; padding: 20px;">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Logofolio Social</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Sama Bokk</h3>
+              <p class="project-excerpt">Identité chaleureuse illustrant l'union et la force collective.</p>
+              <div class="project-tags"><span class="tag-pill">Social</span><span class="tag-pill">Logo</span></div>
+            </div>
+          </div>
+
+          <!-- 15. Terangapay (Logofolio) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Terangapay - Fintech & Paiement" data-category-label="Logofolio" data-src="Logofolio/Terangapay.jpg">
+            <div class="project-thumb" style="background: #0c0e14; display: flex; align-items: center; justify-content: center;">
+              <img src="Logofolio/Terangapay.jpg" alt="Terangapay Logo" style="object-fit: contain; padding: 20px;">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Logofolio Fintech</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Terangapay</h3>
+              <p class="project-excerpt">Logo moderne conçu pour une solution de paiement mobile.</p>
+              <div class="project-tags"><span class="tag-pill">Fintech</span><span class="tag-pill">Logo</span></div>
+            </div>
+          </div>
+
+          <!-- 16. Wootal Agency (Logofolio) -->
+          <div class="project-card" data-category="branding" data-lightbox data-title="Wootal Agency - Agence Créative" data-category-label="Logofolio" data-src="Logofolio/wootal agency.jpg">
+            <div class="project-thumb" style="background: #0c0e14; display: flex; align-items: center; justify-content: center;">
+              <img src="Logofolio/wootal agency.jpg" alt="Wootal Agency Logo" style="object-fit: contain; padding: 20px;">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Logofolio Agence</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Wootal Agency</h3>
+              <p class="project-excerpt">Signature graphique pour une agence créative et média.</p>
+              <div class="project-tags"><span class="tag-pill">Agency</span><span class="tag-pill">Logo</span></div>
+            </div>
+          </div>
+
+          <!-- 7. Festival Ndawrabine (Affiches) -->
+          <div class="project-card" data-category="affiches" data-lightbox data-title="Festival Ndawrabine" data-category-label="Affiches" data-src="affiches/festival-ndawrabine/cover.jpg">
+            <div class="project-thumb">
+              <img src="affiches/festival-ndawrabine/cover.jpg" alt="Festival Ndawrabine">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Festival & Culture</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Festival Ndawrabine</h3>
+              <p class="project-excerpt">Affiche officielle d'un festival traditionnel et culturel d'envergure.</p>
+              <div class="project-tags"><span class="tag-pill">Culture</span><span class="tag-pill">Poster</span></div>
+            </div>
+          </div>
+
+          <!-- 8. Orbit 7 (Affiches) -->
+          <div class="project-card" data-category="affiches" data-lightbox data-title="Orbit 7" data-category-label="Affiches" data-src="affiches/orbit-7/cover.jpg">
+            <div class="project-thumb">
+              <img src="affiches/orbit-7/cover.jpg" alt="Orbit 7 Poster">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Affiches & Posters</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Orbit 7</h3>
+              <p class="project-excerpt">Conception graphique futuriste et spatiale pour l'événement Orbit 7.</p>
+              <div class="project-tags"><span class="tag-pill">Sci-Fi</span><span class="tag-pill">Event</span></div>
+            </div>
+          </div>
+
+          <!-- 9. Lagos Vibes (Affiches) -->
+          <div class="project-card" data-category="affiches" data-lightbox data-title="Lagos Vibes - Night Festival" data-category-label="Affiches" data-src="affiches/lagos-vibes/cover.jpg">
+            <div class="project-thumb">
+              <img src="affiches/lagos-vibes/cover.jpg" alt="Lagos Vibes">
+              <span class="project-badge-count"><i class="fas fa-expand"></i> HD</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Affiches & Posters</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Lagos Vibes</h3>
+              <p class="project-excerpt">Affiche musicale aux teintes électrisantes et festives.</p>
+              <div class="project-tags"><span class="tag-pill">Music</span><span class="tag-pill">Nightlife</span></div>
+            </div>
+          </div>
+
+          <!-- 10. Campagne Élan Citoyen (Campagnes) -->
+          <div class="project-card" data-category="campagnes" data-lightbox data-title="Campagne Élan Citoyen - Engagement & Société" data-category-label="Campagnes" data-gallery='[
+            {"src":"affiches/campagne-elan-citoyen/cover.jpg", "title":"Élan Citoyen - Couverture"},
+            {"src":"affiches/campagne-elan-citoyen/img1.jpg", "title":"Élan Citoyen - Visuel 1"},
+            {"src":"affiches/campagne-elan-citoyen/img2.jpg", "title":"Élan Citoyen - Visuel 2"},
+            {"src":"affiches/campagne-elan-citoyen/img3.jpg", "title":"Élan Citoyen - Visuel 3"},
+            {"src":"affiches/campagne-elan-citoyen/img4.jpg", "title":"Élan Citoyen - Visuel 4"},
+            {"src":"affiches/campagne-elan-citoyen/img5.jpg", "title":"Élan Citoyen - Visuel 5"}
+          ]'>
+            <div class="project-thumb">
+              <img src="affiches/campagne-elan-citoyen/cover.jpg" alt="Campagne Élan Citoyen">
+              <span class="project-badge-count"><i class="fas fa-images"></i> 6 visuels</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Campagne Citoyenne</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Campagne Élan Citoyen</h3>
+              <p class="project-excerpt">Série de visuels percutants d'engagement et de sensibilisation civique.</p>
+              <div class="project-tags"><span class="tag-pill">Campagne</span><span class="tag-pill">Citoyenneté</span></div>
+            </div>
+          </div>
+
+          <!-- 11. Covers (Covers) -->
+          <div class="project-card" data-category="covers" data-lightbox data-title="Collection Covers & Artworks" data-category-label="Covers" data-gallery='[
+            {"src":"cover/JPG/Fichier 2-100.jpg", "title":"Cover Design 1"},
+            {"src":"cover/JPG/Fichier 3-100.jpg", "title":"Cover Design 2"},
+            {"src":"cover/JPG/Fichier 4@2x-100.jpg", "title":"Cover Design 3"},
+            {"src":"cover/JPG/Fichier 5@2x-100.jpg", "title":"Cover Design 4"},
+            {"src":"cover/JPG/Fichier 6-100.jpg", "title":"Cover Design 5"},
+            {"src":"cover/JPG/Fichier 7-100.jpg", "title":"Cover Design 6"}
+          ]'>
+            <div class="project-thumb">
+              <img src="cover/JPG/Fichier 2-100.jpg" alt="Cover Design">
+              <span class="project-badge-count"><i class="fas fa-images"></i> 6 visuels</span>
+              <div class="project-overlay-btn"><span class="overlay-circle"><i class="fas fa-search-plus"></i></span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-cat">Covers & Édition</span><span class="project-year">2024</span></div>
+              <h3 class="project-name">Covers & Artworks</h3>
+              <p class="project-excerpt">Création de pochettes d'albums et couvertures de magazines.</p>
+              <div class="project-tags"><span class="tag-pill">Cover</span><span class="tag-pill">Editorial</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="dot"></span>
+            <span>HAWA POUYE</span>
+          </a>
+          <p>Directrice Artistique et Brand Designer passionnée par la création d'univers visuels mémorables et impactants.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À Propos</a></li>
+            <li><a href="projects.html">Tous les Projets</a></li>
+            <li><a href="branding.html">Branding</a></li>
+            <li><a href="affiches.html">Affiches</a></li>
+            <li><a href="covers.html">Covers</a></li>
+            <li><a href="campagnes.html">Campagnes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Spécialités</h4>
+          <ul>
+            <li><a href="branding.html">Identité de Marque</a></li>
+            <li><a href="affiches.html">Création d'Affiches</a></li>
+            <li><a href="covers.html">Covers & Pochettes</a></li>
+            <li><a href="campagnes.html">Campagnes Publicitaires</a></li>
+            <li><a href="campagnes.html">Calendriers Officiels</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact & Réseaux</h4>
+          <ul>
+            <li><a href="contact.html"><i class="fas fa-envelope" style="margin-right: 8px;"></i> Me contacter</a></li>
+            <li><a href="https://www.instagram.com/its_chivaaaa/" target="_blank"><i class="fab fa-instagram" style="margin-right: 8px;"></i> Instagram</a></li>
+            <li><a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin" style="margin-right: 8px;"></i> LinkedIn</a></li>
+            <li><a href="https://www.behance.net/hawapouye" target="_blank"><i class="fab fa-behance" style="margin-right: 8px;"></i> Behance</a></li>
+            <li style="margin-top: 10px;"><a href="admin.html" style="opacity: 0.7; font-size: 0.82rem;"><i class="fas fa-cog" style="margin-right: 6px;"></i> Espace Back-Office</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Hawa Pouye. Tous droits réservés.</p>
+        <p>Directrice Artistique & Visual Designer</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX MODAL ================= -->
+  <div id="lightboxModal" class="lightbox-modal">
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-title-box">
+          <h3 id="lightboxTitle">Aperçu du Projet</h3>
+          <p id="lightboxCat">Portfolio</p>
+        </div>
+        <button class="lightbox-close-btn" aria-label="Fermer">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <button class="lightbox-nav-btn prev" aria-label="Précédent"><i class="fas fa-chevron-left"></i></button>
+        <img id="lightboxImg" src="" alt="Aperçu">
+        <button class="lightbox-nav-btn next" aria-label="Suivant"><i class="fas fa-chevron-right"></i></button>
+      </div>
+      <div class="lightbox-footer">
+        <span id="lightboxCounter" class="lightbox-counter">1 / 1</span>
+        <div id="lightboxThumbs" class="lightbox-thumbs"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
